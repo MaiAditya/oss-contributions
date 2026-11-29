@@ -1,6 +1,6 @@
 # pipecat-ai/pipecat #6902: fix(zoom): confirm the finalize for an empty committed transcript
 
-- **Status:** in review (opened 2026-11-20)
+- **Status:** merged 2026-11-26 by @aconchillo
 - **Pull request:** https://github.com/pipecat-ai/pipecat/pull/6902
 - **Issue:** https://github.com/pipecat-ai/pipecat/issues/6901
 - **Size:** +34 / -0 in 3 files, 3 commit(s)

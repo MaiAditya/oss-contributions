@@ -1,6 +1,6 @@
 # openlit/openlit #1953: fix(litellm): record model and messages passed positionally
 
-- **Status:** in review (opened 2026-11-12)
+- **Status:** merged 2026-11-28 by @AmanAgarwal041
 - **Pull request:** https://github.com/openlit/openlit/pull/1953
 - **Issue:** https://github.com/openlit/openlit/issues/1952
 - **Size:** +237 / -16 in 4 files, 1 commit(s)

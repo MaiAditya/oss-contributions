@@ -1,10 +1,10 @@
 # openlit/openlit
 
-Same agent, Smaller bill. The tools and infrastructure to get more work from your AI. Fewer tokens. Less compute. Lower cost.
+Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent &amp; LLM observability with evals, guardrails, prompt management, cost &amp; GPU monitoring. Self-host free.
 
 - Repository: https://github.com/openlit/openlit
-- Stars: 3,104
+- Stars: 3,111
 
 | PR | Title | Status |
 |---|---|---|
-| [#1953](../prs/openlit-openlit-1953.md) | fix(litellm): record model and messages passed positionally | in review (opened 2026-11-12) |
+| [#1953](../prs/openlit-openlit-1953.md) | fix(litellm): record model and messages passed positionally | merged 2026-11-28 by @AmanAgarwal041 |

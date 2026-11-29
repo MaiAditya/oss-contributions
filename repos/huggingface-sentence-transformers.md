@@ -3,10 +3,11 @@
 State-of-the-Art Embeddings, Retrieval, and Reranking
 
 - Repository: https://github.com/huggingface/sentence-transformers
-- Stars: 19,307
+- Stars: 19,315
 
 | PR | Title | Status |
 |---|---|---|
+| [#4449](../prs/huggingface-sentence-transformers-4449.md) | &#91;fix&#93; Use encode&#95;query/encode&#95;document in SparseEncoder model cards for IR models | merged 2026-11-27 by @tomaarsen |
 | [#4431](../prs/huggingface-sentence-transformers-4431.md) | &#91;docs&#93; Fix the inference-free SPLADE learning&#95;rate&#95;mapping pattern for Router parameter names | merged 2026-11-25 by @tomaarsen |
 | [#4420](../prs/huggingface-sentence-transformers-4420.md) | &#91;fix&#93; Avoid CrossEncoder input column collisions with batch metadata | merged 2026-11-23 by @tomaarsen |
 | [#4410](../prs/huggingface-sentence-transformers-4410.md) | &#91;fix&#93; Raise clear ValueErrors for empty or mismatched evaluator inputs | merged 2026-11-20 by @tomaarsen |

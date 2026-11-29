@@ -3,7 +3,7 @@
 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows
 
 - Repository: https://github.com/neuml/txtai
-- Stars: 13,734
+- Stars: 13,749
 
 | PR | Title | Status |
 |---|---|---|
