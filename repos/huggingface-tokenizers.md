@@ -3,7 +3,7 @@
 💥 Fast State-of-the-Art Tokenizers optimized for Research and Production
 
 - Repository: https://github.com/huggingface/tokenizers
-- Stars: 11,340
+- Stars: 11,349
 
 | PR | Title | Status |
 |---|---|---|
