@@ -1,6 +1,6 @@
 # lmnr-ai/lmnr-python #438: fix(observe): keep positional-only and &#42;args values when a &#42;&#42;kwargs key shares their name
 
-- **Status:** in review (opened 2026-11-15)
+- **Status:** merged 2026-11-30 by @dinmukhamedm
 - **Pull request:** https://github.com/lmnr-ai/lmnr-python/pull/438
 - **Issue:** https://github.com/lmnr-ai/lmnr-python/issues/437
 - **Size:** +23 / -5 in 3 files, 1 commit(s)
