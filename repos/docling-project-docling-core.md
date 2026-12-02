@@ -3,7 +3,7 @@
 Docling core data types and transformations
 
 - Repository: https://github.com/docling-project/docling-core
-- Stars: 304
+- Stars: 307
 
 | PR | Title | Status |
 |---|---|---|

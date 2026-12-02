@@ -3,7 +3,7 @@
 OpenTelemetry Instrumentation for AI Observability
 
 - Repository: https://github.com/Arize-ai/openinference
-- Stars: 1,344
+- Stars: 1,347
 
 | PR | Title | Status |
 |---|---|---|
