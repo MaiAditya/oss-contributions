@@ -8,3 +8,4 @@ Additional packages (components, document stores and the likes) to extend the ca
 | PR | Title | Status |
 |---|---|---|
 | [#4303](../prs/deepset-ai-haystack-core-integrations-4303.md) | fix: Ollama - map done&#95;reason "length" to finish&#95;reason "length" | merged 2026-11-26 by @davidsbatista |
+| [#4399](../prs/deepset-ai-haystack-core-integrations-4399.md) | fix: watsonx - report token usage for streaming responses | in review (opened 2026-12-04) |
