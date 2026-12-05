@@ -3,7 +3,7 @@
 A python native client for easy interaction with a Weaviate instance.
 
 - Repository: https://github.com/weaviate/weaviate-python-client
-- Stars: 230
+- Stars: 231
 
 | PR | Title | Status |
 |---|---|---|

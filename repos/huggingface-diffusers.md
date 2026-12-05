@@ -3,7 +3,7 @@
 🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.
 
 - Repository: https://github.com/huggingface/diffusers
-- Stars: 35,020
+- Stars: 35,033
 
 | PR | Title | Status |
 |---|---|---|
