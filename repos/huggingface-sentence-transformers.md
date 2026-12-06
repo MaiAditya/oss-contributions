@@ -3,7 +3,7 @@
 State-of-the-Art Embeddings, Retrieval, and Reranking
 
 - Repository: https://github.com/huggingface/sentence-transformers
-- Stars: 19,339
+- Stars: 19,345
 
 | PR | Title | Status |
 |---|---|---|
@@ -15,3 +15,4 @@ State-of-the-Art Embeddings, Retrieval, and Reranking
 | [#4397](../prs/huggingface-sentence-transformers-4397.md) | &#91;fix&#93; Resolve similarity per call in pairwise evaluators instead of latching onto the first model | merged 2026-11-17 by @tomaarsen |
 | [#4383](../prs/huggingface-sentence-transformers-4383.md) | &#91;fix&#93; Always evaluate `main_similarity` when `similarity_fn_names` omits it | merged 2026-11-16 by @tomaarsen |
 | [#4313](../prs/huggingface-sentence-transformers-4313.md) | &#91;fix&#93; Score ParaphraseMiningEvaluator with the model's similarity function | merged 2026-11-09 by @tomaarsen |
+| [#4541](../prs/huggingface-sentence-transformers-4541.md) | &#91;fix&#93; Support per-dataset router&#95;mapping in CrossEncoderTrainer | in review (opened 2026-12-06) |

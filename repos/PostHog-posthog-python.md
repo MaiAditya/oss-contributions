@@ -12,3 +12,4 @@ Send usage data from your Python code to PostHog.
 | [#1277](../prs/PostHog-posthog-python-1277.md) | fix(exceptions): match project root on directory boundaries for in&#95;app | merged 2026-11-18 by @turnipdabeets |
 | [#1267](../prs/PostHog-posthog-python-1267.md) | fix: mark an exception taken from sys.exc&#95;info() as captured | merged 2026-11-17 by @hpouillot |
 | [#1256](../prs/PostHog-posthog-python-1256.md) | fix(ai): give Claude Agent SDK generations their tool results and every output block | merged 2026-11-16 by @marandaneto |
+| [#1353](../prs/PostHog-posthog-python-1353.md) | fix(ai): declare inclusive cache reporting on OpenAI wrapper generations | in review (opened 2026-12-06) |

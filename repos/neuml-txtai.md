@@ -3,10 +3,11 @@
 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows
 
 - Repository: https://github.com/neuml/txtai
-- Stars: 13,780
+- Stars: 13,789
 
 | PR | Title | Status |
 |---|---|---|
+| [#1789](../prs/neuml-txtai-1789.md) | Separate translated lines and chunks with a space | merged 2026-12-06 by @davidmezzetti |
 | [#1653](../prs/neuml-txtai-1653.md) | Strip thinking text when the chat template opens the think tag in the prompt | merged 2026-11-24 by @davidmezzetti |
 | [#1648](../prs/neuml-txtai-1648.md) | Fix OpenAI chat completions with generation parameters for embeddings and workflows | merged 2026-11-22 by @davidmezzetti |
 | [#1640](../prs/neuml-txtai-1640.md) | Add OpenAI client LLM and Vectors providers | merged 2026-11-22 by @davidmezzetti |
@@ -23,3 +24,4 @@
 | [#1550](../prs/neuml-txtai-1550.md) | Track nested parentheses in SQL function arguments | merged 2026-11-12 by @davidmezzetti |
 | [#1535](../prs/neuml-txtai-1535.md) | Split signs from operators when tokenizing SQL | merged 2026-11-12 by @davidmezzetti |
 | [#1523](../prs/neuml-txtai-1523.md) | Use each similar clause's own number of candidates when batching | merged 2026-11-06 by @davidmezzetti |
+| [#1794](../prs/neuml-txtai-1794.md) | Pass stop strings to non-streaming Hugging Face LLM generation | in review (opened 2026-12-06) |

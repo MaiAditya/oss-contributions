@@ -1,0 +1,24 @@
+# reflex-dev/reflex #8143: fix: return falsy values from ObjectVar.get like dict.get
+
+- **Status:** in review (opened 2026-12-06)
+- **Pull request:** https://github.com/reflex-dev/reflex/pull/8143
+- **Issue:** https://github.com/reflex-dev/reflex/issues/8142
+- **Size:** +60 / -12 in 3 files, 1 commit(s)
+
+## Summary
+
+fix: return falsy values from ObjectVar.get like dict.get
+
+## Commits
+
+| Commit | Date | Author | Message |
+|---|---|---|---|
+| [`422a92a9`](https://github.com/reflex-dev/reflex/pull/8143/commits/422a92a98ca9c0d29589e4f138b37ab789a6fb22) | 2026-12-06 | MaiAditya | fix: return falsy values from ObjectVar.get like dict.get |
+
+## Files changed
+
+| File | Added | Removed |
+|---|---|---|
+| <code>packages/reflex-base/news/+object-var-get-falsy-values.bugfix.md</code> | +1 | -0 |
+| <code>packages/reflex-base/src/reflex&#95;base/vars/object.py</code> | +22 | -12 |
+| <code>tests/units/test&#95;var.py</code> | +37 | -0 |

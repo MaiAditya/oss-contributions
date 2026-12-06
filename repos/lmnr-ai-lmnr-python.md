@@ -3,7 +3,7 @@
 
 
 - Repository: https://github.com/lmnr-ai/lmnr-python
-- Stars: 58
+- Stars: 59
 
 | PR | Title | Status |
 |---|---|---|
