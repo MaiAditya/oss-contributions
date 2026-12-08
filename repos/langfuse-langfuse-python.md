@@ -3,7 +3,7 @@
 🪢 Langfuse Python SDK
 
 - Repository: https://github.com/langfuse/langfuse-python
-- Stars: 527
+- Stars: 528
 
 | PR | Title | Status |
 |---|---|---|

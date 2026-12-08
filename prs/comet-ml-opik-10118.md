@@ -1,6 +1,6 @@
 # comet-ml/opik #10118: &#91;issue-10117&#93; &#91;SDK&#93; fix: log DSPy LM spans for models without a provider prefix
 
-- **Status:** in review (opened 2026-12-06)
+- **Status:** merged 2026-12-08 by @BorisTkachenko
 - **Pull request:** https://github.com/comet-ml/opik/pull/10118
 - **Issue:** https://github.com/comet-ml/opik/issues/10117
 - **Size:** +25 / -4 in 2 files, 1 commit(s)
