@@ -1,12 +1,16 @@
 # embeddings-benchmark/mteb #6105: fix: apply static prompt&#95;dict prompts in VllmEncoderWrapper and OpenAIAPIEncodeWrapper
 
-- **Status:** in review (opened 2026-12-06)
+- **Status:** merged 2026-12-06 by @Samoed
 - **Pull request:** https://github.com/embeddings-benchmark/mteb/pull/6105
 - **Size:** +109 / -50 in 5 files, 2 commit(s)
 
-## Summary
+## Problem
 
-fix: apply static prompt&#95;dict prompts in VllmEncoderWrapper and OpenAIAPIEncodeWrapper
+`VllmEncoderWrapper` and `OpenAIAPIEncodeWrapper` sent texts without their prefixes when `use_instructions=False`, so e5-style models were scored without `query: ` or `passage: `.
+
+## Fix
+
+Looked up static prompts in `prompts_dict` with `get_prompt`, as `OpenAIAPITokenEmbedWrapper` does.
 
 ## Commits
 

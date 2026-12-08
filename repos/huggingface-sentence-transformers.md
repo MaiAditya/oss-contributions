@@ -3,7 +3,7 @@
 State-of-the-Art Embeddings, Retrieval, and Reranking
 
 - Repository: https://github.com/huggingface/sentence-transformers
-- Stars: 19,345
+- Stars: 19,349
 
 | PR | Title | Status |
 |---|---|---|

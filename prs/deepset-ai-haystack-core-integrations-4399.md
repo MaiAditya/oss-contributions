@@ -5,9 +5,13 @@
 - **Issue:** https://github.com/deepset-ai/haystack-core-integrations/issues/4398
 - **Size:** +125 / -3 in 2 files, 1 commit(s)
 
-## Summary
+## Problem
 
-fix: watsonx - report token usage for streaming responses
+`WatsonxChatGenerator` replies had `meta["usage"]` set to `None` when a `streaming_callback` was used, so streaming runs lost token counts.
+
+## Fix
+
+Read `usage` from stream events, in a final chunk with choices or a trailing one without, into `meta["usage"]`.
 
 ## Commits
 

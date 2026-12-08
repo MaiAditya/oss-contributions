@@ -5,9 +5,13 @@
 - **Issue:** https://github.com/huggingface/sentence-transformers/issues/4540
 - **Size:** +105 / -1 in 3 files, 1 commit(s)
 
-## Summary
+## Problem
 
-&#91;fix&#93; Support per-dataset router&#95;mapping in CrossEncoderTrainer
+`CrossEncoderTrainingArguments.router_mapping` was ignored in training on a `DatasetDict`, and the model card used task `document`, so `CrossEncoderTrainer` could raise `No route found`.
+
+## Fix
+
+Added the `dataset_name` column for per-dataset mappings and expanded the mapping for model card dataset statistics.
 
 ## Commits
 

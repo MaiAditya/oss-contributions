@@ -5,9 +5,13 @@
 - **Issue:** https://github.com/Arize-ai/openinference/issues/4496
 - **Size:** +735 / -92 in 3 files, 1 commit(s)
 
-## Summary
+## Problem
 
-fix(instrumentation): keep decorator spans open across generator iteration
+`OITracer` decorators ended the span when a generator was created, and `llm` and `decision` left their span current between yielded items.
+
+## Fix
+
+Kept spans open across generator and async generator iteration and ended them on exhaustion, error or early close.
 
 ## Commits
 

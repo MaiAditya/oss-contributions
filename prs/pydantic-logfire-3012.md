@@ -5,9 +5,13 @@
 - **Issue:** https://github.com/pydantic/logfire/issues/3011
 - **Size:** +52 / -16 in 2 files, 1 commit(s)
 
-## Summary
+## Problem
 
-Record token usage on OpenAI Agents response spans when sensitive data is excluded
+With sensitive data tracing turned off, OpenAI Agents Responses API spans had no `gen_ai.usage` input, output, cache-read or reasoning token attributes.
+
+## Fix
+
+Kept recording token usage attributes on Responses API spans when sensitive data is excluded.
 
 ## Commits
 

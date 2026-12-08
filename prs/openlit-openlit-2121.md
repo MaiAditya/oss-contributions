@@ -5,9 +5,13 @@
 - **Issue:** https://github.com/openlit/openlit/issues/2120
 - **Size:** +211 / -3 in 2 files, 1 commit(s)
 
-## Summary
+## Problem
 
-fix(vertexai): read generation&#95;config passed as a GenerationConfig object
+Vertex AI spans were marked ERROR and lost token counts, cost and messages when `generation_config` was a `GenerationConfig` object, because the code called `.get()` on it.
+
+## Fix
+
+Added `_generation_config` to convert `to_dict()` objects to dicts before reading request parameters.
 
 ## Commits
 

@@ -5,9 +5,13 @@
 - **Issue:** https://github.com/neuml/txtai/issues/1788
 - **Size:** +14 / -3 in 2 files, 1 commit(s)
 
-## Summary
+## Problem
 
-Separate translated lines and chunks with a space
+`Translation.translate` ran multi-line and long inputs together with no separator, so translated lines and chunks were glued into one string.
+
+## Fix
+
+Joined translated lines and chunks of the same input with a space, in plain and `showmodels` output.
 
 ## Commits
 

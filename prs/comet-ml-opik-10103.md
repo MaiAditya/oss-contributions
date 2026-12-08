@@ -5,9 +5,13 @@
 - **Issue:** https://github.com/comet-ml/opik/issues/10102
 - **Size:** +174 / -3 in 3 files, 1 commit(s)
 
-## Summary
+## Problem
 
-&#91;issue-10102&#93; &#91;SDK&#93; fix: keep reasoning&#95;content in streamed LiteLLM traces
+`track_completion` dropped reasoning from streamed LiteLLM completions, so logged span output lacked `reasoning_content`.
+
+## Fix
+
+Joined streamed `reasoning_content` deltas into `message.reasoning_content` of the aggregated response.
 
 ## Commits
 

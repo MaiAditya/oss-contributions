@@ -5,9 +5,13 @@
 - **Issue:** https://github.com/comet-ml/opik/issues/10117
 - **Size:** +25 / -4 in 2 files, 1 commit(s)
 
-## Summary
+## Problem
 
-&#91;issue-10117&#93; &#91;SDK&#93; fix: log DSPy LM spans for models without a provider prefix
+`OpikCallback` logged no LM span for DSPy model names without a provider prefix, such as `dspy.LM("gpt-4o-mini")`, so traces had no usage or cost.
+
+## Fix
+
+Treated a model name without `/` as provider `openai`, as DSPy does, and kept splitting prefixed names.
 
 ## Commits
 

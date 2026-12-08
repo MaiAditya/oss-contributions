@@ -5,9 +5,13 @@
 - **Issue:** https://github.com/lmnr-ai/lmnr-python/issues/472
 - **Size:** +164 / -5 in 3 files, 1 commit(s)
 
-## Summary
+## Problem
 
-fix(anthropic): keep the Stream API on instrumented create(stream=True) results
+With Anthropic instrumentation on, `messages.create(stream=True)` returned a bare generator, so `with`, `close()` and `.response` failed.
+
+## Fix
+
+Wrapped the SDK `Stream` and `AsyncStream` in a `wrapt.ObjectProxy` that records through the existing generator.
 
 ## Commits
 

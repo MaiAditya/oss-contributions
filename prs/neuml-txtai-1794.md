@@ -1,13 +1,17 @@
 # neuml/txtai #1794: Pass stop strings to non-streaming Hugging Face LLM generation
 
-- **Status:** in review (opened 2026-12-06)
+- **Status:** merged 2026-12-08 by @davidmezzetti
 - **Pull request:** https://github.com/neuml/txtai/pull/1794
 - **Issue:** https://github.com/neuml/txtai/issues/1793
 - **Size:** +6 / -1 in 2 files, 1 commit(s)
 
-## Summary
+## Problem
 
-Pass stop strings to non-streaming Hugging Face LLM generation
+Non-streaming generation with Hugging Face models ignored `stop`; only the streaming path honored it.
+
+## Fix
+
+Set `stop_strings` next to the tokenizer in `HFLLM.parameters` and extended `testStop` to cover both paths.
 
 ## Commits
 

@@ -5,9 +5,13 @@
 - **Issue:** https://github.com/PostHog/posthog-python/issues/1352
 - **Size:** +267 / -4 in 4 files, 1 commit(s)
 
-## Summary
+## Problem
 
-fix(ai): declare inclusive cache reporting on OpenAI wrapper generations
+The OpenAI wrapper did not declare that cached tokens are included in the input total, so Claude models via OpenRouter had cached tokens billed twice.
+
+## Fix
+
+Set `$ai_cache_reporting_exclusive` to `False` for OpenAI-shaped usage, as the Gemini wrapper already does.
 
 ## Commits
 

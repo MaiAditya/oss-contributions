@@ -5,9 +5,13 @@
 - **Issue:** https://github.com/reflex-dev/reflex/issues/8142
 - **Size:** +60 / -12 in 3 files, 1 commit(s)
 
-## Summary
+## Problem
 
-fix: return falsy values from ObjectVar.get like dict.get
+`ObjectVar.get` returned the default when a key held a falsy value such as `0`, `""`, `False`, `[]` or `{}`.
+
+## Fix
+
+Rendered `.get` with nullish coalescing so stored falsy values are returned and only missing or null values fall back.
 
 ## Commits
 
