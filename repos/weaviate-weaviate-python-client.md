@@ -7,4 +7,4 @@ Official Python client for Weaviate, the open-source vector database. Sync and a
 
 | PR | Title | Status |
 |---|---|---|
-| [#2272](../prs/weaviate-weaviate-python-client-2272.md) | fix(generative): return xAI and DeepSeek metadata in generative results | in review (opened 2026-11-20) |
+| [#2272](../prs/weaviate-weaviate-python-client-2272.md) | fix(generative): return xAI and DeepSeek metadata in generative results | merged 2026-12-09 by @g-despot |

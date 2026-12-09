@@ -3,7 +3,7 @@
 An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines.
 
 - Repository: https://github.com/data-privacy-stack/presidio
-- Stars: 12,233
+- Stars: 12,245
 
 | PR | Title | Status |
 |---|---|---|

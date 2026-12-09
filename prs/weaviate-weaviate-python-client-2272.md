@@ -1,6 +1,6 @@
 # weaviate/weaviate-python-client #2272: fix(generative): return xAI and DeepSeek metadata in generative results
 
-- **Status:** in review (opened 2026-11-20)
+- **Status:** merged 2026-12-09 by @g-despot
 - **Pull request:** https://github.com/weaviate/weaviate-python-client/pull/2272
 - **Issue:** https://github.com/weaviate/weaviate-python-client/issues/2271
 - **Size:** +11 / -1 in 3 files, 1 commit(s)
