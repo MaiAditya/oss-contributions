@@ -3,7 +3,7 @@
 Python client for Qdrant vector search engine
 
 - Repository: https://github.com/qdrant/qdrant-client
-- Stars: 1,382
+- Stars: 1,383
 
 | PR | Title | Status |
 |---|---|---|

@@ -3,7 +3,7 @@
 LlamaIndex is the document processing platform for AI
 
 - Repository: https://github.com/run-llama/llama_index
-- Stars: 53,205
+- Stars: 53,197
 
 | PR | Title | Status |
 |---|---|---|

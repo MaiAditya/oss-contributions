@@ -1,9 +1,9 @@
 # Arize-ai/openinference #4377: fix(haystack): capture cache and reasoning token counts
 
-- **Status:** in review (opened 2026-11-19)
+- **Status:** merged 2026-12-10 by @caroger
 - **Pull request:** https://github.com/Arize-ai/openinference/pull/4377
 - **Issue:** https://github.com/Arize-ai/openinference/issues/4376
-- **Size:** +102 / -0 in 4 files, 1 commit(s)
+- **Size:** +102 / -0 in 4 files, 2 commit(s)
 
 ## Problem
 
@@ -18,6 +18,7 @@ Recorded cached, cache-write and reasoning token counts from `usage` details as 
 | Commit | Date | Author | Message |
 |---|---|---|---|
 | [`9fe36422`](https://github.com/Arize-ai/openinference/pull/4377/commits/9fe364228f1fa5ba58ecd3ea4e7cc07c25dbd474) | 2026-11-19 | MaiAditya | fix(haystack): capture cache and reasoning token counts |
+| [`d91a9b2e`](https://github.com/Arize-ai/openinference/pull/4377/commits/d91a9b2edf310b41ca6f499f199c9c5ed3e2ae6a) | 2026-12-10 | caroger | Merge branch 'main' into fix/haystack-cache-reasoning-tokens |
 
 ## Files changed
 

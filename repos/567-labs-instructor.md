@@ -3,7 +3,7 @@
 structured outputs for llms 
 
 - Repository: https://github.com/567-labs/instructor
-- Stars: 14,174
+- Stars: 14,176
 
 | PR | Title | Status |
 |---|---|---|

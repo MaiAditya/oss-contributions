@@ -3,7 +3,7 @@
 Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent &amp; LLM observability with evals, guardrails, prompt management, cost &amp; GPU monitoring. Self-host free.
 
 - Repository: https://github.com/openlit/openlit
-- Stars: 3,143
+- Stars: 3,146
 
 | PR | Title | Status |
 |---|---|---|

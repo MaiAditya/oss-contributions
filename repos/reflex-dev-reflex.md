@@ -3,7 +3,7 @@
 🕸️ Web apps in pure Python 🐍
 
 - Repository: https://github.com/reflex-dev/reflex
-- Stars: 29,091
+- Stars: 29,088
 
 | PR | Title | Status |
 |---|---|---|
