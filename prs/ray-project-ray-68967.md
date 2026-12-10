@@ -5,9 +5,13 @@
 - **Issue:** https://github.com/ray-project/ray/issues/68960
 - **Size:** +87 / -9 in 3 files, 1 commit(s)
 
-## Summary
+## Problem
 
-&#91;RLlib&#93; Skip the optimizer step on non-finite gradients when torch&#95;skip&#95;nan&#95;gradients=True
+With `torch_skip_nan_gradients=True`, `TorchLearner.apply_gradients` still ran the optimizer step on `nan` gradients, so `nan` reached Adam's state and the parameters.
+
+## Fix
+
+Negated the flag in the guard so the step is skipped when any gradient is non-finite, and added a test.
 
 ## Commits
 

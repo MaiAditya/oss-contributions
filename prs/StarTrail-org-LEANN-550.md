@@ -5,9 +5,13 @@
 - **Issue:** https://github.com/StarTrail-org/LEANN/issues/549
 - **Size:** +39 / -0 in 3 files, 1 commit(s)
 
-## Summary
+## Problem
 
-fix(cli): keep the passage id scheme when rebuild and watch replay a build
+`leann rebuild` and `leann watch` dropped `--id-scheme` when replaying a build, so `content-hash` indexes came back with sequential IDs after a file changed.
+
+## Fix
+
+Passed the `passage_id_scheme` stored in `meta.json` as `--id-scheme` when reconstructing build arguments.
 
 ## Commits
 

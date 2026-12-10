@@ -3,7 +3,7 @@
 🕸️ Web apps in pure Python 🐍
 
 - Repository: https://github.com/reflex-dev/reflex
-- Stars: 29,088
+- Stars: 29,089
 
 | PR | Title | Status |
 |---|---|---|
@@ -15,4 +15,3 @@
 | [#8143](../prs/reflex-dev-reflex-8143.md) | fix: return falsy values from ObjectVar.get like dict.get | in review (opened 2026-12-06) |
 | [#7891](../prs/reflex-dev-reflex-7891.md) | fix: resolve relative alembic script&#95;location before matching frames | in review (opened 2026-11-13) |
 | [#7882](../prs/reflex-dev-reflex-7882.md) | fix: reject page routes that match the same URLs | in review (opened 2026-11-13) |
-| [#7881](../prs/reflex-dev-reflex-7881.md) | fix: handle symlinks when zipping the app for export | in review (opened 2026-11-13) |

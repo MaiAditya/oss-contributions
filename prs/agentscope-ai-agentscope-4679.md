@@ -5,9 +5,13 @@
 - **Issue:** https://github.com/agentscope-ai/agentscope/issues/4678
 - **Size:** +33 / -1 in 2 files, 1 commit(s)
 
-## Summary
+## Problem
 
-fix(model): reject interrupted deepseek non-streaming generations
+Non-streaming DeepSeek generations interrupted with `insufficient_system_resource` or `aborted` came back as completed replies, with truncated tool-call arguments repaired into a dispatchable call.
+
+## Fix
+
+Raised a `RuntimeError` for non-terminal finish reasons, matching streaming mode, and added a test.
 
 ## Commits
 
