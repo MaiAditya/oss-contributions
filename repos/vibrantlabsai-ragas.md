@@ -3,7 +3,7 @@
 Supercharge Your LLM Application Evaluations 🚀
 
 - Repository: https://github.com/vibrantlabsai/ragas
-- Stars: 16,586
+- Stars: 16,590
 
 | PR | Title | Status |
 |---|---|---|

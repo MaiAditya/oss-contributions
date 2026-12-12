@@ -3,7 +3,7 @@
 We write your reusable computer vision tools. 💜
 
 - Repository: https://github.com/roboflow/supervision
-- Stars: 51,992
+- Stars: 52,026
 
 | PR | Title | Status |
 |---|---|---|
