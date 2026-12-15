@@ -3,7 +3,7 @@
 Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.
 
 - Repository: https://github.com/ray-project/ray
-- Stars: 44,535
+- Stars: 44,539
 
 | PR | Title | Status |
 |---|---|---|

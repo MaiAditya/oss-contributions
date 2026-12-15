@@ -3,7 +3,7 @@
 Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.
 
 - Repository: https://github.com/lancedb/lancedb
-- Stars: 12,086
+- Stars: 12,088
 
 | PR | Title | Status |
 |---|---|---|

@@ -1,6 +1,6 @@
 # comet-ml/opik #10103: &#91;issue-10102&#93; &#91;SDK&#93; fix: keep reasoning&#95;content in streamed LiteLLM traces
 
-- **Status:** in review (opened 2026-12-04)
+- **Status:** merged 2026-12-15 by @andrescrz
 - **Pull request:** https://github.com/comet-ml/opik/pull/10103
 - **Issue:** https://github.com/comet-ml/opik/issues/10102
 - **Size:** +174 / -3 in 3 files, 1 commit(s)

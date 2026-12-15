@@ -3,7 +3,7 @@
 Get your documents ready for gen AI
 
 - Repository: https://github.com/docling-project/docling
-- Stars: 71,978
+- Stars: 72,003
 
 | PR | Title | Status |
 |---|---|---|
