@@ -1,6 +1,6 @@
 # StarTrail-org/LEANN #550: fix(cli): keep the passage id scheme when rebuild and watch replay a build
 
-- **Status:** in review (opened 2026-12-09)
+- **Status:** merged 2026-12-15 by @ASuresh0524
 - **Pull request:** https://github.com/StarTrail-org/LEANN/pull/550
 - **Issue:** https://github.com/StarTrail-org/LEANN/issues/549
 - **Size:** +39 / -0 in 3 files, 1 commit(s)

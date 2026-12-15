@@ -1,6 +1,6 @@
 # deepset-ai/haystack-core-integrations #4399: fix: watsonx - report token usage for streaming responses
 
-- **Status:** in review (opened 2026-12-04)
+- **Status:** merged 2026-12-14 by @bogdankostic
 - **Pull request:** https://github.com/deepset-ai/haystack-core-integrations/pull/4399
 - **Issue:** https://github.com/deepset-ai/haystack-core-integrations/issues/4398
 - **Size:** +125 / -3 in 2 files, 1 commit(s)
