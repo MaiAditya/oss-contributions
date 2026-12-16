@@ -3,7 +3,7 @@
 Additional packages (components, document stores and the likes) to extend the capabilities of Haystack
 
 - Repository: https://github.com/deepset-ai/haystack-core-integrations
-- Stars: 215
+- Stars: 216
 
 | PR | Title | Status |
 |---|---|---|

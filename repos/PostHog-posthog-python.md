@@ -7,6 +7,7 @@ Send usage data from your Python code to PostHog.
 
 | PR | Title | Status |
 |---|---|---|
+| [#1390](../prs/PostHog-posthog-python-1390.md) | fix(ai): capture Gemini tools from a dict config | merged 2026-12-16 by @turnipdabeets |
 | [#1353](../prs/PostHog-posthog-python-1353.md) | fix(ai): declare inclusive cache reporting on OpenAI wrapper generations | merged 2026-12-09 by @ioannisj |
 | [#1299](../prs/PostHog-posthog-python-1299.md) | fix(ai): don't double-count Gemini reasoning tokens in the LangChain callback handler | merged 2026-11-24 by @dustinbyrne |
 | [#1287](../prs/PostHog-posthog-python-1287.md) | fix(ai): read OpenAI Agents response span usage when sensitive data is off | merged 2026-11-23 by @dustinbyrne |

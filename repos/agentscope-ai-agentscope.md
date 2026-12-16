@@ -3,7 +3,7 @@
 Build and run agents you can see, understand and trust.
 
 - Repository: https://github.com/agentscope-ai/agentscope
-- Stars: 37,590
+- Stars: 37,626
 
 | PR | Title | Status |
 |---|---|---|
