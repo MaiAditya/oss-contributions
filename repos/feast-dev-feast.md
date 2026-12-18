@@ -3,7 +3,7 @@
 The Open Source Feature Store for AI/ML
 
 - Repository: https://github.com/feast-dev/feast
-- Stars: 7,399
+- Stars: 7,401
 
 | PR | Title | Status |
 |---|---|---|

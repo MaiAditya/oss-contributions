@@ -3,7 +3,7 @@
 The LLM Evaluation Framework
 
 - Repository: https://github.com/confident-ai/deepeval
-- Stars: 20,288
+- Stars: 20,320
 
 | PR | Title | Status |
 |---|---|---|
