@@ -3,7 +3,7 @@
 - **Status:** in review (opened 2026-11-16)
 - **Pull request:** https://github.com/embeddings-benchmark/mteb/pull/5897
 - **Issue:** https://github.com/embeddings-benchmark/mteb/issues/5896
-- **Size:** +57 / -15 in 2 files, 6 commit(s)
+- **Size:** +723 / -124 in 17 files, 11 commit(s)
 
 ## Problem
 
@@ -23,10 +23,30 @@ Excluded queries without reranking candidates in the shared retrieval filter, af
 | [`6a051286`](https://github.com/embeddings-benchmark/mteb/pull/5897/commits/6a0512861552021afe6a5a24855d7746a030e890) | 2026-11-25 | Samoed | Delete tests/test&#95;models/test&#95;random&#95;colbert&#95;baseline.py |
 | [`483f6593`](https://github.com/embeddings-benchmark/mteb/pull/5897/commits/483f6593a4f39118f9bb4b550050e787791ee74d) | 2026-12-15 | Samoed | Merge remote-tracking branch 'origin/main' into fix/random-colbert-missing-top-ranked |
 | [`9d403e0a`](https://github.com/embeddings-benchmark/mteb/pull/5897/commits/9d403e0a1ebd09bb87666f92fdcc64f250787e2a) | 2026-12-15 | Samoed | update |
+| [`44103c20`](https://github.com/embeddings-benchmark/mteb/pull/5897/commits/44103c2038ae1720d680f0b70765274d79568f83) | 2026-12-18 | Samoed | improve statistics calculation |
+| [`5668da6d`](https://github.com/embeddings-benchmark/mteb/pull/5897/commits/5668da6d198362705deb2ec3455e397c2bdc76df) | 2026-12-18 | Samoed | compute relevant docs per query |
+| [`67d20656`](https://github.com/embeddings-benchmark/mteb/pull/5897/commits/67d20656e802bd593457b3ebd4384d0300465c78) | 2026-12-18 | Samoed | examples |
+| [`9d4bcce8`](https://github.com/embeddings-benchmark/mteb/pull/5897/commits/9d4bcce8e9a2d33feb949e323e9ca57ba03b9b8a) | 2026-12-19 | Samoed | more |
+| [`20e383ef`](https://github.com/embeddings-benchmark/mteb/pull/5897/commits/20e383eff71469686c99cf4d70e7d60f59a0bc79) | 2026-12-19 | Samoed | update |
 
 ## Files changed
 
 | File | Added | Removed |
 |---|---|---|
-| <code>mteb/abstasks/retrieval.py</code> | +24 | -4 |
+| <code>mteb/abstasks/&#95;statistics&#95;calculation.py</code> | +32 | -22 |
+| <code>mteb/abstasks/retrieval.py</code> | +33 | -9 |
+| <code>mteb/descriptive&#95;stats/Reranking/Vidore3ComputerScienceBGEm3Reranking.v2.json</code> | +43 | -8 |
+| <code>mteb/descriptive&#95;stats/Reranking/Vidore3ComputerScienceBM25sReranking.v2.json</code> | +43 | -8 |
+| <code>mteb/descriptive&#95;stats/Reranking/Vidore3EnergyBM25sReranking.v2.json</code> | +43 | -8 |
+| <code>mteb/descriptive&#95;stats/Reranking/Vidore3FinanceEnBM25sReranking.v2.json</code> | +43 | -8 |
+| <code>mteb/descriptive&#95;stats/Reranking/Vidore3FinanceFrBM25sReranking.v2.json</code> | +43 | -8 |
+| <code>mteb/descriptive&#95;stats/Reranking/Vidore3HrBM25sReranking.v2.json</code> | +43 | -8 |
+| <code>mteb/descriptive&#95;stats/Reranking/Vidore3IndustrialBM25sReranking.v2.json</code> | +43 | -8 |
+| <code>mteb/descriptive&#95;stats/Reranking/Vidore3PharmaceuticalsBM25sReranking.v2.json</code> | +43 | -8 |
+| <code>mteb/descriptive&#95;stats/Reranking/Vidore3PhysicsBM25sReranking.v2.json</code> | +43 | -8 |
+| <code>mteb/mocks/mock&#95;tasks/reranking.py</code> | +45 | -0 |
+| <code>mteb/mocks/mock&#95;tasks/retrieval.py</code> | +20 | -0 |
+| <code>mteb/types/statistics.py</code> | +10 | -0 |
+| <code>tests/test&#95;abstasks/test&#95;retrieval&#95;statistics.py</code> | +68 | -5 |
 | <code>tests/test&#95;search&#95;index/test&#95;search&#95;index.py</code> | +33 | -11 |
+| <code>tests/test&#95;tasks/test&#95;task&#95;quality.py</code> | +95 | -5 |

@@ -3,7 +3,7 @@
 Official inference library for pre-processing of Mistral models
 
 - Repository: https://github.com/mistralai/mistral-common
-- Stars: 976
+- Stars: 977
 
 | PR | Title | Status |
 |---|---|---|

@@ -3,10 +3,11 @@
 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows
 
 - Repository: https://github.com/neuml/txtai
-- Stars: 13,854
+- Stars: 13,856
 
 | PR | Title | Status |
 |---|---|---|
+| [#1946](../prs/neuml-txtai-1946.md) | Check for index files under the prefix when an object storage index exists | merged 2026-12-18 by @davidmezzetti |
 | [#1794](../prs/neuml-txtai-1794.md) | Pass stop strings to non-streaming Hugging Face LLM generation | merged 2026-12-08 by @davidmezzetti |
 | [#1789](../prs/neuml-txtai-1789.md) | Separate translated lines and chunks with a space | merged 2026-12-06 by @davidmezzetti |
 | [#1653](../prs/neuml-txtai-1653.md) | Strip thinking text when the chat template opens the think tag in the prompt | merged 2026-11-24 by @davidmezzetti |
@@ -25,4 +26,3 @@
 | [#1550](../prs/neuml-txtai-1550.md) | Track nested parentheses in SQL function arguments | merged 2026-11-12 by @davidmezzetti |
 | [#1535](../prs/neuml-txtai-1535.md) | Split signs from operators when tokenizing SQL | merged 2026-11-12 by @davidmezzetti |
 | [#1523](../prs/neuml-txtai-1523.md) | Use each similar clause's own number of candidates when batching | merged 2026-11-06 by @davidmezzetti |
-| [#1946](../prs/neuml-txtai-1946.md) | Check for index files under the prefix when an object storage index exists | in review (opened 2026-12-18) |

@@ -3,7 +3,7 @@
 MTEB: State-of-the-art evaluation of embeddings across languages and modalities
 
 - Repository: https://github.com/embeddings-benchmark/mteb
-- Stars: 3,545
+- Stars: 3,549
 
 | PR | Title | Status |
 |---|---|---|
