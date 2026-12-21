@@ -1,6 +1,6 @@
 # agentscope-ai/agentscope #4679: fix(model): reject interrupted deepseek non-streaming generations
 
-- **Status:** in review (opened 2026-12-09)
+- **Status:** merged 2026-12-21 by @qbc2016
 - **Pull request:** https://github.com/agentscope-ai/agentscope/pull/4679
 - **Issue:** https://github.com/agentscope-ai/agentscope/issues/4678
 - **Size:** +33 / -1 in 2 files, 1 commit(s)

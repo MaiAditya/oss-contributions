@@ -3,7 +3,7 @@
 AI observability platform for production LLM and agent systems.
 
 - Repository: https://github.com/pydantic/logfire
-- Stars: 4,604
+- Stars: 4,606
 
 | PR | Title | Status |
 |---|---|---|

@@ -2,12 +2,15 @@
 
 Bug fixes and improvements I have contributed to open-source AI/ML projects. Each pull request has its own page with the problem, the fix, every commit and the files changed.
 
-**76 merged** · **34 in review** · **40 repositories** · **74 issues reported**
+**79 merged** · **31 in review** · **40 repositories** · **74 issues reported**
 
 ## Pull requests
 
 | Repository | PR | Title | Status | Lines |
 |---|---|---|---|---|
+| [Unstructured-IO/unstructured](repos/Unstructured-IO-unstructured.md) | [#4816](prs/Unstructured-IO-unstructured-4816.md) | fix(chunking): keep a table's caption when the table is split into TableChunks | merged 2026-12-21 | +379/-4 |
+| [agentscope-ai/agentscope](repos/agentscope-ai-agentscope.md) | [#4679](prs/agentscope-ai-agentscope-4679.md) | fix(model): reject interrupted deepseek non-streaming generations | merged 2026-12-21 | +33/-1 |
+| [embeddings-benchmark/mteb](repos/embeddings-benchmark-mteb.md) | [#5897](prs/embeddings-benchmark-mteb-5897.md) | fix: skip queries without reranking candidates | merged 2026-12-20 | +741/-124 |
 | [neuml/txtai](repos/neuml-txtai.md) | [#1946](prs/neuml-txtai-1946.md) | Check for index files under the prefix when an object storage index exists | merged 2026-12-18 | +61/-20 |
 | [PostHog/posthog-python](repos/PostHog-posthog-python.md) | [#1400](prs/PostHog-posthog-python-1400.md) | fix(ai): capture streamed OpenAI custom tool calls | merged 2026-12-17 | +164/-0 |
 | [PostHog/posthog-python](repos/PostHog-posthog-python.md) | [#1390](prs/PostHog-posthog-python-1390.md) | fix(ai): capture Gemini tools from a dict config | merged 2026-12-16 | +44/-2 |
@@ -87,28 +90,25 @@ Bug fixes and improvements I have contributed to open-source AI/ML projects. Eac
 | [reflex-dev/reflex](repos/reflex-dev-reflex.md) | [#8310](prs/reflex-dev-reflex-8310.md) | fix: accept a handler list or lambda as rx.clipboard on&#95;paste | in review | +156/-7 |
 | [Arize-ai/openinference](repos/Arize-ai-openinference.md) | [#4778](prs/Arize-ai-openinference-4778.md) | fix(langchain): record cache writes reported per TTL | in review | +100/-0 |
 | [ray-project/ray](repos/ray-project-ray.md) | [#68967](prs/ray-project-ray-68967.md) | &#91;RLlib&#93; Skip the optimizer step on non-finite gradients when torch&#95;skip&#95;nan&#95;gradients=True | in review | +87/-9 |
-| [agentscope-ai/agentscope](repos/agentscope-ai-agentscope.md) | [#4679](prs/agentscope-ai-agentscope-4679.md) | fix(model): reject interrupted deepseek non-streaming generations | in review | +33/-1 |
 | [reflex-dev/reflex](repos/reflex-dev-reflex.md) | [#8143](prs/reflex-dev-reflex-8143.md) | fix: return falsy values from ObjectVar.get like dict.get | in review | +60/-12 |
 | [huggingface/sentence-transformers](repos/huggingface-sentence-transformers.md) | [#4541](prs/huggingface-sentence-transformers-4541.md) | &#91;fix&#93; Support per-dataset router&#95;mapping in CrossEncoderTrainer | in review | +105/-1 |
 | [openlit/openlit](repos/openlit-openlit.md) | [#2121](prs/openlit-openlit-2121.md) | fix(vertexai): read generation&#95;config passed as a GenerationConfig object | in review | +211/-3 |
 | [Arize-ai/openinference](repos/Arize-ai-openinference.md) | [#4552](prs/Arize-ai-openinference-4552.md) | fix(instrumentation): keep decorator spans open across generator iteration | in review | +884/-97 |
 | [pydantic/logfire](repos/pydantic-logfire.md) | [#3012](prs/pydantic-logfire-3012.md) | Record token usage on OpenAI Agents response spans when sensitive data is excluded | in review | +52/-16 |
-| [lmnr-ai/lmnr-python](repos/lmnr-ai-lmnr-python.md) | [#473](prs/lmnr-ai-lmnr-python-473.md) | fix(anthropic): keep the Stream API on instrumented create(stream=True) results | in review | +255/-12 |
+| [lmnr-ai/lmnr-python](repos/lmnr-ai-lmnr-python.md) | [#473](prs/lmnr-ai-lmnr-python-473.md) | fix(anthropic): keep the Stream API on instrumented create(stream=True) results | in review | +270/-14 |
 | [qdrant/fastembed](repos/qdrant-fastembed.md) | [#919](prs/qdrant-fastembed-919.md) | Add perplexity-ai/pplx-embed-v1-0.6b text embedding model | in review | +102/-0 |
 | [feast-dev/feast](repos/feast-dev-feast.md) | [#7205](prs/feast-dev-feast-7205.md) | fix: Transform every row when writing to a singleton Python ODFV | in review | +384/-27 |
 | [run-llama/llama_index](repos/run-llama-llama_index.md) | [#24351](prs/run-llama-llama_index-24351.md) | fix(core): read provider token counts from additional&#95;kwargs in TokenCountingHandler | in review | +132/-28 |
 | [crewAIInc/crewAI](repos/crewAIInc-crewAI.md) | [#9611](prs/crewAIInc-crewAI-9611.md) | fix(llm): keep timeout and context&#95;window&#95;size when copying LLM | in review | +36/-0 |
-| [Unstructured-IO/unstructured](repos/Unstructured-IO-unstructured.md) | [#4816](prs/Unstructured-IO-unstructured-4816.md) | fix(chunking): keep a table's caption when the table is split into TableChunks | in review | +379/-4 |
 | [Arize-ai/openinference](repos/Arize-ai-openinference.md) | [#4393](prs/Arize-ai-openinference-4393.md) | fix(agno): set total, reasoning and audio token counts on every path | in review | +204/-103 |
 | [vibrantlabsai/ragas](repos/vibrantlabsai-ragas.md) | [#3135](prs/vibrantlabsai-ragas-3135.md) | fix(testset): generate exactly testset&#95;size samples | in review | +108/-2 |
 | [567-labs/instructor](repos/567-labs-instructor.md) | [#3088](prs/567-labs-instructor-3088.md) | fix(retry): report IncompleteOutputException to error hooks | in review | +132/-3 |
 | [data-privacy-stack/presidio](repos/data-privacy-stack-presidio.md) | [#2520](prs/data-privacy-stack-presidio-2520.md) | fix(analyzer): count context words glued to an entity with ":" | in review | +68/-4 |
 | [docling-project/docling-core](repos/docling-project-docling-core.md) | [#1059](prs/docling-project-docling-core-1059.md) | fix(doclang): wrap additional InlineGroup children of a TextItem in &lt;text&gt; | in review | +50/-1 |
 | [google/adk-python](repos/google-adk-python.md) | [#8260](prs/google-adk-python-8260.md) | fix(live): retry 1008 "already connected" and back off on reconnect | in review | +282/-4 |
-| [embeddings-benchmark/mteb](repos/embeddings-benchmark-mteb.md) | [#5897](prs/embeddings-benchmark-mteb-5897.md) | fix: skip queries without reranking candidates | in review | +723/-124 |
 | [docling-project/docling](repos/docling-project-docling.md) | [#5405](prs/docling-project-docling-5405.md) | fix(jats): keep author affiliations given in place or without an id | in review | +1677/-1504 |
 | [huggingface/datasets](repos/huggingface-datasets.md) | [#9048](prs/huggingface-datasets-9048.md) | Fix `batch(by_column=..., drop_last_batch=True)` dropping complete groups | in review | +32/-1 |
-| [huggingface/tokenizers](repos/huggingface-tokenizers.md) | [#2691](prs/huggingface-tokenizers-2691.md) | fix(bpe): keep byte-level vocab entries outside the byte alphabet as written | in review | +92/-10 |
+| [huggingface/tokenizers](repos/huggingface-tokenizers.md) | [#2691](prs/huggingface-tokenizers-2691.md) | fix(bpe): keep byte-level vocab entries outside the byte alphabet as written | in review | +99/-17 |
 | [docling-project/docling](repos/docling-project-docling.md) | [#5315](prs/docling-project-docling-5315.md) | feat(jats): add article keywords to the document metadata | in review | +274/-1 |
 | [lancedb/lancedb](repos/lancedb-lancedb.md) | [#4989](prs/lancedb-lancedb-4989.md) | fix(python): support nested constrained types in pydantic schemas | in review | +69/-1 |
 | [confident-ai/deepeval](repos/confident-ai-deepeval.md) | [#3644](prs/confident-ai-deepeval-3644.md) | fix: escape test data and reasons in the console report | in review | +217/-22 |
@@ -123,7 +123,7 @@ Bug fixes and improvements I have contributed to open-source AI/ML projects. Eac
 
 | Repository | Issue | Title | Status | Fix PR |
 |---|---|---|---|---|
-| [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | [#4678](https://github.com/agentscope-ai/agentscope/issues/4678) | &#91;Bug&#93;: DeepSeekChatModel (non-streaming) reports interrupted generations as completed and repairs their truncated tool calls | open | [#4679](prs/agentscope-ai-agentscope-4679.md) |
+| [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | [#4678](https://github.com/agentscope-ai/agentscope/issues/4678) | &#91;Bug&#93;: DeepSeekChatModel (non-streaming) reports interrupted generations as completed and repairs their truncated tool calls | closed (fixed) | [#4679](prs/agentscope-ai-agentscope-4679.md) |
 | [Arize-ai/openinference](https://github.com/Arize-ai/openinference) | [#4415](https://github.com/Arize-ai/openinference/issues/4415) | &#91;bug&#93; beeai: prompt cache read/write token counts are not recorded on LLM spans | closed (fixed) | [#4416](prs/Arize-ai-openinference-4416.md) |
 | [Arize-ai/openinference](https://github.com/Arize-ai/openinference) | [#4575](https://github.com/Arize-ai/openinference/issues/4575) | &#91;bug&#93; llama-index: OpenAIResponses spans have no token counts when streamed, and drop cached/cache-write/reasoning counts otherwise | open | - |
 | [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | [#18507](https://github.com/Arize-ai/phoenix/issues/18507) | &#91;BUG&#93;: Sync evaluators lose the evaluator span when run through async&#95;evaluate, so their child spans start a new trace | closed (fixed) | - |
@@ -148,7 +148,7 @@ Bug fixes and improvements I have contributed to open-source AI/ML projects. Eac
 | [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | [#5869](https://github.com/embeddings-benchmark/mteb/issues/5869) | Encoders with euclidean or manhattan similarity raise "Similarity function not specified." | closed (fixed) | [#5870](prs/embeddings-benchmark-mteb-5870.md) |
 | [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | [#5877](https://github.com/embeddings-benchmark/mteb/issues/5877) | `mteb.evaluate` returns cached splits and subsets that the task doesn't ask for | closed (fixed) | [#5879](prs/embeddings-benchmark-mteb-5879.md) |
 | [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | [#5878](https://github.com/embeddings-benchmark/mteb/issues/5878) | `mteb.evaluate(model, [])` raises `UnboundLocalError` | closed (fixed) | [#5880](prs/embeddings-benchmark-mteb-5880.md) |
-| [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | [#5896](https://github.com/embeddings-benchmark/mteb/issues/5896) | `mteb/baseline-random-colbert` crashes on reranking queries without `top_ranked` candidates | open | [#5897](prs/embeddings-benchmark-mteb-5897.md) |
+| [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | [#5896](https://github.com/embeddings-benchmark/mteb/issues/5896) | `mteb/baseline-random-colbert` crashes on reranking queries without `top_ranked` candidates | closed (fixed) | [#5897](prs/embeddings-benchmark-mteb-5897.md) |
 | [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | [#5900](https://github.com/embeddings-benchmark/mteb/issues/5900) | `BenchmarkResults` drops results whose model revision is `None` | closed | - |
 | [feast-dev/feast](https://github.com/feast-dev/feast) | [#7204](https://github.com/feast-dev/feast/issues/7204) | Writing to a singleton Python ODFV with write&#95;to&#95;online&#95;store=True fails for scalar outputs and filtered dataframes | open | [#7205](prs/feast-dev-feast-7205.md) |
 | [huggingface/accelerate](https://github.com/huggingface/accelerate) | [#4469](https://github.com/huggingface/accelerate/issues/4469) | accelerator.reduce(tensor, "mean") fails on integer tensors when more than one process is used | closed (fixed) | - |
@@ -202,45 +202,45 @@ Bug fixes and improvements I have contributed to open-source AI/ML projects. Eac
 
 | Repository | About | Stars |
 |---|---|---|
-| [docling-project/docling](repos/docling-project-docling.md) | Get your documents ready for gen AI | 72,161 |
-| [crewAIInc/crewAI](repos/crewAIInc-crewAI.md) | Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empower… | 62,037 |
-| [run-llama/llama_index](repos/run-llama-llama_index.md) | LlamaIndex is the document processing platform for AI | 53,300 |
-| [roboflow/supervision](repos/roboflow-supervision.md) | We write your reusable computer vision tools. 💜 | 52,151 |
-| [ray-project/ray](repos/ray-project-ray.md) | Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML w… | 44,561 |
-| [agentscope-ai/agentscope](repos/agentscope-ai-agentscope.md) | Build and run agents you can see, understand and trust. | 37,754 |
-| [huggingface/diffusers](repos/huggingface-diffusers.md) | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch. | 35,135 |
-| [reflex-dev/reflex](repos/reflex-dev-reflex.md) | 🕸️ Web apps in pure Python 🐍 | 29,089 |
-| [deepset-ai/haystack](repos/deepset-ai-haystack.md) | Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modul… | 27,271 |
-| [comet-ml/opik](repos/comet-ml-opik.md) | Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, auto… | 23,662 |
-| [google/adk-python](repos/google-adk-python.md) | An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibil… | 22,720 |
-| [huggingface/datasets](repos/huggingface-datasets.md) | 🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools | 22,264 |
-| [huggingface/peft](repos/huggingface-peft.md) | 🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning. | 22,032 |
-| [confident-ai/deepeval](repos/confident-ai-deepeval.md) | The LLM Evaluation Framework | 20,334 |
-| [huggingface/sentence-transformers](repos/huggingface-sentence-transformers.md) | State-of-the-Art Embeddings, Retrieval, and Reranking | 19,403 |
-| [pipecat-ai/pipecat](repos/pipecat-ai-pipecat.md) | Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community. | 17,928 |
-| [vibrantlabsai/ragas](repos/vibrantlabsai-ragas.md) | Supercharge Your LLM Application Evaluations 🚀 | 16,638 |
-| [Unstructured-IO/unstructured](repos/Unstructured-IO-unstructured.md) | Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex do… | 15,988 |
-| [567-labs/instructor](repos/567-labs-instructor.md) | structured outputs for llms | 14,203 |
-| [StarTrail-org/LEANN](repos/StarTrail-org-LEANN.md) | &#91;MLsys2026 Best Paper&#93;: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage savings while… | 13,877 |
-| [neuml/txtai](repos/neuml-txtai.md) | 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows | 13,856 |
-| [Arize-ai/phoenix](repos/Arize-ai-phoenix.md) | AI Observability &amp; Evaluation | 12,731 |
-| [data-privacy-stack/presidio](repos/data-privacy-stack-presidio.md) | An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, a… | 12,399 |
-| [lancedb/lancedb](repos/lancedb-lancedb.md) | Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less. | 12,105 |
-| [huggingface/tokenizers](repos/huggingface-tokenizers.md) | 💥 Fast State-of-the-Art Tokenizers optimized for Research and Production | 11,435 |
-| [feast-dev/feast](repos/feast-dev-feast.md) | The Open Source Feature Store for AI/ML | 7,403 |
-| [pydantic/logfire](repos/pydantic-logfire.md) | AI observability platform for production LLM and agent systems. | 4,604 |
-| [embeddings-benchmark/mteb](repos/embeddings-benchmark-mteb.md) | MTEB: State-of-the-art evaluation of embeddings across languages and modalities | 3,549 |
-| [qdrant/fastembed](repos/qdrant-fastembed.md) | Fast, Accurate, Lightweight Python library to make State of the Art Embedding | 3,392 |
-| [openlit/openlit](repos/openlit-openlit.md) | Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent &amp; LLM observability with evals, guardrails, pr… | 3,168 |
-| [medplum/medplum](repos/medplum-medplum.md) | Medplum is a healthcare platform that helps you quickly develop high-quality compliant applications. | 2,877 |
+| [docling-project/docling](repos/docling-project-docling.md) | Get your documents ready for gen AI | 72,245 |
+| [crewAIInc/crewAI](repos/crewAIInc-crewAI.md) | Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empower… | 62,100 |
+| [run-llama/llama_index](repos/run-llama-llama_index.md) | LlamaIndex is the document processing platform for AI | 53,322 |
+| [roboflow/supervision](repos/roboflow-supervision.md) | We write your reusable computer vision tools. 💜 | 52,220 |
+| [ray-project/ray](repos/ray-project-ray.md) | Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML w… | 44,579 |
+| [agentscope-ai/agentscope](repos/agentscope-ai-agentscope.md) | Build and run agents you can see, understand and trust. | 37,846 |
+| [huggingface/diffusers](repos/huggingface-diffusers.md) | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch. | 35,151 |
+| [reflex-dev/reflex](repos/reflex-dev-reflex.md) | 🕸️ Web apps in pure Python 🐍 | 29,118 |
+| [deepset-ai/haystack](repos/deepset-ai-haystack.md) | Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modul… | 27,296 |
+| [comet-ml/opik](repos/comet-ml-opik.md) | Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, auto… | 23,686 |
+| [google/adk-python](repos/google-adk-python.md) | An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibil… | 22,769 |
+| [huggingface/datasets](repos/huggingface-datasets.md) | 🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools | 22,270 |
+| [huggingface/peft](repos/huggingface-peft.md) | 🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning. | 22,042 |
+| [confident-ai/deepeval](repos/confident-ai-deepeval.md) | The LLM Evaluation Framework | 20,379 |
+| [huggingface/sentence-transformers](repos/huggingface-sentence-transformers.md) | State-of-the-Art Embeddings, Retrieval, and Reranking | 19,416 |
+| [pipecat-ai/pipecat](repos/pipecat-ai-pipecat.md) | Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community. | 18,030 |
+| [vibrantlabsai/ragas](repos/vibrantlabsai-ragas.md) | Supercharge Your LLM Application Evaluations 🚀 | 16,657 |
+| [Unstructured-IO/unstructured](repos/Unstructured-IO-unstructured.md) | Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex do… | 16,008 |
+| [567-labs/instructor](repos/567-labs-instructor.md) | structured outputs for llms | 14,205 |
+| [StarTrail-org/LEANN](repos/StarTrail-org-LEANN.md) | &#91;MLsys2026 Best Paper&#93;: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage savings while… | 13,878 |
+| [neuml/txtai](repos/neuml-txtai.md) | 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows | 13,859 |
+| [Arize-ai/phoenix](repos/Arize-ai-phoenix.md) | AI Observability &amp; Evaluation | 12,748 |
+| [data-privacy-stack/presidio](repos/data-privacy-stack-presidio.md) | An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, a… | 12,434 |
+| [lancedb/lancedb](repos/lancedb-lancedb.md) | Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less. | 12,120 |
+| [huggingface/tokenizers](repos/huggingface-tokenizers.md) | 💥 Fast State-of-the-Art Tokenizers optimized for Research and Production | 11,450 |
+| [feast-dev/feast](repos/feast-dev-feast.md) | The Open Source Feature Store for AI/ML | 7,408 |
+| [pydantic/logfire](repos/pydantic-logfire.md) | AI observability platform for production LLM and agent systems. | 4,606 |
+| [embeddings-benchmark/mteb](repos/embeddings-benchmark-mteb.md) | MTEB: State-of-the-art evaluation of embeddings across languages and modalities | 3,552 |
+| [qdrant/fastembed](repos/qdrant-fastembed.md) | Fast, Accurate, Lightweight Python library to make State of the Art Embedding | 3,394 |
+| [openlit/openlit](repos/openlit-openlit.md) | Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent &amp; LLM observability with evals, guardrails, pr… | 3,175 |
+| [medplum/medplum](repos/medplum-medplum.md) | Medplum is a healthcare platform that helps you quickly develop high-quality compliant applications. | 2,881 |
 | [qdrant/qdrant-client](repos/qdrant-qdrant-client.md) | Python client for Qdrant vector search engine | 1,386 |
-| [Arize-ai/openinference](repos/Arize-ai-openinference.md) | OpenTelemetry Instrumentation for AI Observability | 1,369 |
-| [mistralai/mistral-common](repos/mistralai-mistral-common.md) | Official inference library for pre-processing of Mistral models | 977 |
+| [Arize-ai/openinference](repos/Arize-ai-openinference.md) | OpenTelemetry Instrumentation for AI Observability | 1,373 |
+| [mistralai/mistral-common](repos/mistralai-mistral-common.md) | Official inference library for pre-processing of Mistral models | 980 |
 | [langfuse/langfuse-python](repos/langfuse-langfuse-python.md) | 🪢 Langfuse Python SDK | 531 |
-| [docling-project/docling-core](repos/docling-project-docling-core.md) | Docling core data types and transformations | 310 |
+| [docling-project/docling-core](repos/docling-project-docling-core.md) | Docling core data types and transformations | 311 |
 | [weaviate/weaviate-python-client](repos/weaviate-weaviate-python-client.md) | Official Python client for Weaviate, the open-source vector database. Sync and async clients over REST and gRPC, plus a… | 231 |
-| [deepset-ai/haystack-core-integrations](repos/deepset-ai-haystack-core-integrations.md) | Additional packages (components, document stores and the likes) to extend the capabilities of Haystack | 216 |
+| [deepset-ai/haystack-core-integrations](repos/deepset-ai-haystack-core-integrations.md) | Additional packages (components, document stores and the likes) to extend the capabilities of Haystack | 217 |
 | [PostHog/posthog-python](repos/PostHog-posthog-python.md) | Send usage data from your Python code to PostHog. | 67 |
 | [lmnr-ai/lmnr-python](repos/lmnr-ai-lmnr-python.md) |  | 59 |
 
-_Last updated 2026-12-19. Generated from the GitHub API._
+_Last updated 2026-12-21. Generated from the GitHub API._

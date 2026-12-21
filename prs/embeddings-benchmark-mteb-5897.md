@@ -1,9 +1,9 @@
 # embeddings-benchmark/mteb #5897: fix: skip queries without reranking candidates
 
-- **Status:** in review (opened 2026-11-16)
+- **Status:** merged 2026-12-20 by @Samoed
 - **Pull request:** https://github.com/embeddings-benchmark/mteb/pull/5897
 - **Issue:** https://github.com/embeddings-benchmark/mteb/issues/5896
-- **Size:** +723 / -124 in 17 files, 11 commit(s)
+- **Size:** +741 / -124 in 17 files, 14 commit(s)
 
 ## Problem
 
@@ -28,6 +28,9 @@ Excluded queries without reranking candidates in the shared retrieval filter, af
 | [`67d20656`](https://github.com/embeddings-benchmark/mteb/pull/5897/commits/67d20656e802bd593457b3ebd4384d0300465c78) | 2026-12-18 | Samoed | examples |
 | [`9d4bcce8`](https://github.com/embeddings-benchmark/mteb/pull/5897/commits/9d4bcce8e9a2d33feb949e323e9ca57ba03b9b8a) | 2026-12-19 | Samoed | more |
 | [`20e383ef`](https://github.com/embeddings-benchmark/mteb/pull/5897/commits/20e383eff71469686c99cf4d70e7d60f59a0bc79) | 2026-12-19 | Samoed | update |
+| [`b375bc73`](https://github.com/embeddings-benchmark/mteb/pull/5897/commits/b375bc733c7a1949e26a67865fd1fff743e4df6f) | 2026-12-20 | Samoed | fix test |
+| [`fa47f3b6`](https://github.com/embeddings-benchmark/mteb/pull/5897/commits/fa47f3b6790bf02585dff8e579551a5acadcc2b0) | 2026-12-20 | Samoed | add pirvate |
+| [`d4b8cd40`](https://github.com/embeddings-benchmark/mteb/pull/5897/commits/d4b8cd40b8bae5ed24245b85649fd9c89cab988a) | 2026-12-20 | Samoed | Merge branch 'main' into fix/random-colbert-missing-top-ranked |
 
 ## Files changed
 
@@ -49,4 +52,4 @@ Excluded queries without reranking candidates in the shared retrieval filter, af
 | <code>mteb/types/statistics.py</code> | +10 | -0 |
 | <code>tests/test&#95;abstasks/test&#95;retrieval&#95;statistics.py</code> | +68 | -5 |
 | <code>tests/test&#95;search&#95;index/test&#95;search&#95;index.py</code> | +33 | -11 |
-| <code>tests/test&#95;tasks/test&#95;task&#95;quality.py</code> | +95 | -5 |
+| <code>tests/test&#95;tasks/test&#95;task&#95;quality.py</code> | +113 | -5 |

@@ -1,6 +1,6 @@
 # Unstructured-IO/unstructured #4816: fix(chunking): keep a table's caption when the table is split into TableChunks
 
-- **Status:** in review (opened 2026-11-20)
+- **Status:** merged 2026-12-21 by @cragwolfe
 - **Pull request:** https://github.com/Unstructured-IO/unstructured/pull/4816
 - **Issue:** https://github.com/Unstructured-IO/unstructured/issues/4815
 - **Size:** +379 / -4 in 5 files, 4 commit(s)
