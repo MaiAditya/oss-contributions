@@ -3,7 +3,7 @@
 - **Status:** in review (opened 2026-12-16)
 - **Pull request:** https://github.com/reflex-dev/reflex/pull/8310
 - **Issue:** https://github.com/reflex-dev/reflex/issues/8309
-- **Size:** +156 / -7 in 3 files, 5 commit(s)
+- **Size:** +180 / -7 in 3 files, 6 commit(s)
 
 ## Problem
 
@@ -22,11 +22,12 @@ Converted `on_paste` to an `EventChain` and merged its event actions into `usePa
 | [`05c1bf89`](https://github.com/reflex-dev/reflex/pull/8310/commits/05c1bf890594bb25b7fd94d4c25e830babc125bc) | 2026-12-18 | FarhanAliRaza | Merge main to pick up the GCP dry-run test stabilization |
 | [`97ccca1a`](https://github.com/reflex-dev/reflex/pull/8310/commits/97ccca1a6425ee504e3e0666cc1553363bcf1a79) | 2026-12-18 | FarhanAliRaza | Test clipboard hooks without paste handlers |
 | [`bf662ff9`](https://github.com/reflex-dev/reflex/pull/8310/commits/bf662ff9b2dcc4393889f9ba36e6760b69c6dfa0) | 2026-12-18 | FarhanAliRaza | Reuse the normalized paste chain and skip absent handlers |
+| [`bae0cc7f`](https://github.com/reflex-dev/reflex/pull/8310/commits/bae0cc7fcd3fecbf41f134ad3cf5707bf0e3e668) | 2026-12-21 | FarhanAliRaza | Preserve native paste actions requested by any handler |
 
 ## Files changed
 
 | File | Added | Removed |
 |---|---|---|
 | <code>packages/reflex-components-core/news/+clipboard-on-paste-chain.bugfix.md</code> | +1 | -0 |
-| <code>packages/reflex-components-core/src/reflex&#95;components&#95;core/core/clipboard.py</code> | +20 | -7 |
-| <code>tests/units/reflex&#95;components&#95;core/core/test&#95;clipboard.py</code> | +135 | -0 |
+| <code>packages/reflex-components-core/src/reflex&#95;components&#95;core/core/clipboard.py</code> | +24 | -7 |
+| <code>tests/units/reflex&#95;components&#95;core/core/test&#95;clipboard.py</code> | +155 | -0 |

@@ -3,7 +3,7 @@
 Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.
 
 - Repository: https://github.com/pipecat-ai/pipecat
-- Stars: 18,030
+- Stars: 18,043
 
 | PR | Title | Status |
 |---|---|---|
