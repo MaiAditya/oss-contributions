@@ -3,7 +3,7 @@
 🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning.
 
 - Repository: https://github.com/huggingface/peft
-- Stars: 22,046
+- Stars: 22,047
 
 | PR | Title | Status |
 |---|---|---|
