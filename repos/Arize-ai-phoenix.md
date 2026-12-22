@@ -3,7 +3,7 @@
 AI Observability &amp; Evaluation
 
 - Repository: https://github.com/Arize-ai/phoenix
-- Stars: 12,754
+- Stars: 12,765
 
 | PR | Title | Status |
 |---|---|---|

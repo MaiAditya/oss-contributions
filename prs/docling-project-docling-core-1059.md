@@ -1,6 +1,6 @@
 # docling-project/docling-core #1059: fix(doclang): wrap additional InlineGroup children of a TextItem in &lt;text&gt;
 
-- **Status:** in review (opened 2026-11-20)
+- **Status:** merged 2026-12-22 by @ceberam
 - **Pull request:** https://github.com/docling-project/docling-core/pull/1059
 - **Issue:** https://github.com/docling-project/docling-core/issues/1058
 - **Size:** +50 / -1 in 2 files, 1 commit(s)

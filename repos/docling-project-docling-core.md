@@ -7,4 +7,4 @@ Docling core data types and transformations
 
 | PR | Title | Status |
 |---|---|---|
-| [#1059](../prs/docling-project-docling-core-1059.md) | fix(doclang): wrap additional InlineGroup children of a TextItem in &lt;text&gt; | in review (opened 2026-11-20) |
+| [#1059](../prs/docling-project-docling-core-1059.md) | fix(doclang): wrap additional InlineGroup children of a TextItem in &lt;text&gt; | merged 2026-12-22 by @ceberam |

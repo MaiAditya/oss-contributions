@@ -3,7 +3,7 @@
 Fast, Accurate, Lightweight Python library to make State of the Art Embedding
 
 - Repository: https://github.com/qdrant/fastembed
-- Stars: 3,394
+- Stars: 3,395
 
 | PR | Title | Status |
 |---|---|---|

@@ -3,7 +3,7 @@
 Official Python client for Weaviate, the open-source vector database. Sync and async clients over REST and gRPC, plus a Pyodide build for the browser. Manage collections and run vector, keyword and hybrid search.
 
 - Repository: https://github.com/weaviate/weaviate-python-client
-- Stars: 231
+- Stars: 232
 
 | PR | Title | Status |
 |---|---|---|
